@@ -444,197 +444,76 @@ export default function App() {
         </div>
       </section>
 
-      {/* CONTACT */}
-      <section id="contact" className="px-5 py-24">
-        <div className="mx-auto max-w-7xl rounded-[2.5rem] border border-white/10 bg-white/[0.04] p-8 text-center md:p-14">
-          <p className="text-sm font-bold uppercase tracking-[0.25em] text-cyan-300">Contact</p>
-          <h2 className="mt-4 text-4xl font-black md:text-6xl">Bring Class Guard to your school</h2>
-          <p className="mx-auto mt-5 max-w-2xl leading-8 text-slate-400">
-            Schedule a demo and see how Class Guard can improve attendance accuracy,
-            geolocation safety visibility, and school-parent communication.
-          </p>
+     {/* CONTACT */}
+<section id="contact" className="px-5 py-24">
+  <div className="mx-auto max-w-7xl rounded-[3rem] border border-white/10 bg-gradient-to-br from-white/[0.06] to-white/[0.02] p-10 text-center shadow-[0_40px_120px_rgba(0,0,0,.5)] backdrop-blur-2xl md:p-16 relative overflow-hidden">
+    
+    {/* glow effects */}
+    <div className="absolute -top-32 left-1/2 h-72 w-72 -translate-x-1/2 rounded-full bg-cyan-400/20 blur-[120px]" />
+    <div className="absolute bottom-[-8rem] right-[-6rem] h-72 w-72 rounded-full bg-blue-500/20 blur-[120px]" />
 
-          <button
-            type="button"
-            onClick={openDemoForm}
-            className="premium-button mt-8 inline-flex rounded-2xl bg-cyan-300 px-8 py-4 font-black text-slate-950 hover:bg-cyan-200"
-          >
-            Request Demo Form
-          </button>
-        </div>
-      </section>
+    <p className="text-sm font-bold uppercase tracking-[0.3em] text-cyan-300">
+      Contact
+    </p>
 
-      {/* DEMO MODAL */}
-      {isDemoOpen && (
-        <div className="fixed inset-0 z-[100] flex items-center justify-center px-4 py-8">
-          <div
-            className="absolute inset-0 bg-slate-950/80 backdrop-blur-xl"
-            onClick={closeDemoForm}
-          />
+    <h2 className="mt-4 text-4xl font-black leading-tight md:text-6xl">
+      Bring Class Guard to your school
+    </h2>
 
-          <div className="relative max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-[2rem] border border-white/10 bg-slate-950 p-6 shadow-[0_30px_100px_rgba(0,0,0,.65)] md:p-8">
-            <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-cyan-300/70 to-transparent" />
+    <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-300">
+      Schedule a demo and discover how Class Guard improves attendance accuracy,
+      student safety, and real-time school–parent communication.
+    </p>
 
-            <div className="mb-6 flex items-start justify-between gap-4">
-              <div>
-                <p className="text-sm font-bold uppercase tracking-[0.25em] text-cyan-300">
-                  Demo Request
-                </p>
+    {/* CONTACT INFO (PREMIUM CARDS) */}
+    <div className="mx-auto mt-12 grid max-w-4xl gap-5 text-left sm:grid-cols-2">
+      
+      <div className="group rounded-3xl border border-white/10 bg-white/[0.04] p-6 transition hover:-translate-y-1 hover:border-cyan-300/30 hover:bg-cyan-300/5">
+        <p className="text-xs font-bold uppercase tracking-widest text-slate-400">
+          Email
+        </p>
+        <p className="mt-3 text-lg font-black text-white group-hover:text-cyan-200">
+          classguard.support@gmail.com
+        </p>
+      </div>
 
-                <h3 className="mt-3 text-3xl font-black md:text-4xl">
-                  Schedule a Class Guard demo
-                </h3>
+      <div className="group rounded-3xl border border-white/10 bg-white/[0.04] p-6 transition hover:-translate-y-1 hover:border-cyan-300/30 hover:bg-cyan-300/5">
+        <p className="text-xs font-bold uppercase tracking-widest text-slate-400">
+          Phone
+        </p>
+        <p className="mt-3 text-lg font-black text-white group-hover:text-cyan-200">
+          0915 122 4300
+        </p>
+      </div>
 
-                <p className="mt-3 max-w-xl text-sm leading-7 text-slate-400">
-                  Fill out the form below and our team will contact your school for a product walkthrough.
-                </p>
-              </div>
+      <div className="group rounded-3xl border border-white/10 bg-white/[0.04] p-6 transition hover:-translate-y-1 hover:border-cyan-300/30 hover:bg-cyan-300/5">
+        <p className="text-xs font-bold uppercase tracking-widest text-slate-400">
+          Location
+        </p>
+        <p className="mt-3 text-lg font-black text-white group-hover:text-cyan-200">
+          Butuan City, Philippines
+        </p>
+      </div>
 
-              <button
-                type="button"
-                onClick={closeDemoForm}
-                className="rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-2 text-sm font-bold text-slate-300 hover:bg-white/10"
-              >
-                ✕
-              </button>
-            </div>
+      <div className="group rounded-3xl border border-white/10 bg-white/[0.04] p-6 transition hover:-translate-y-1 hover:border-cyan-300/30 hover:bg-cyan-300/5">
+        <p className="text-xs font-bold uppercase tracking-widest text-slate-400">
+          Response Time
+        </p>
+        <p className="mt-3 text-lg font-black text-white group-hover:text-cyan-200">
+          Within 24–48 hours
+        </p>
+      </div>
+    </div>
 
-            {demoSubmitted ? (
-              <div className="rounded-[1.5rem] border border-emerald-400/20 bg-emerald-400/10 p-8 text-center">
-                <div className="mx-auto grid h-14 w-14 place-items-center rounded-full bg-emerald-400 text-2xl text-slate-950">
-                  ✓
-                </div>
-
-                <h4 className="mt-5 text-2xl font-black text-emerald-200">
-                  Demo request received!
-                </h4>
-
-                <p className="mx-auto mt-3 max-w-md text-sm leading-7 text-emerald-100/80">
-                  Thank you for your interest in Class Guard. We will contact you soon to schedule your school demo.
-                </p>
-
-                <button
-                  type="button"
-                  onClick={closeDemoForm}
-                  className="mt-6 rounded-2xl bg-emerald-300 px-6 py-3 font-black text-slate-950 hover:bg-emerald-200"
-                >
-                  Done
-                </button>
-              </div>
-            ) : (
-              <form onSubmit={handleDemoSubmit} className="grid gap-4 md:grid-cols-2">
-                <div>
-                  <label className="mb-2 block text-sm font-bold text-slate-300">
-                    Full Name
-                  </label>
-                  <input
-                    required
-                    type="text"
-                    placeholder="Enter your name"
-                    className="w-full rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-3 text-white outline-none transition placeholder:text-slate-600 focus:border-cyan-300/50 focus:bg-cyan-300/5"
-                  />
-                </div>
-
-                <div>
-                  <label className="mb-2 block text-sm font-bold text-slate-300">
-                    School Name
-                  </label>
-                  <input
-                    required
-                    type="text"
-                    placeholder="Enter school name"
-                    className="w-full rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-3 text-white outline-none transition placeholder:text-slate-600 focus:border-cyan-300/50 focus:bg-cyan-300/5"
-                  />
-                </div>
-
-                <div>
-                  <label className="mb-2 block text-sm font-bold text-slate-300">
-                    Email Address
-                  </label>
-                  <input
-                    required
-                    type="email"
-                    placeholder="school@email.com"
-                    className="w-full rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-3 text-white outline-none transition placeholder:text-slate-600 focus:border-cyan-300/50 focus:bg-cyan-300/5"
-                  />
-                </div>
-
-                <div>
-                  <label className="mb-2 block text-sm font-bold text-slate-300">
-                    Phone Number
-                  </label>
-                  <input
-                    type="tel"
-                    placeholder="09XXXXXXXXX"
-                    className="w-full rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-3 text-white outline-none transition placeholder:text-slate-600 focus:border-cyan-300/50 focus:bg-cyan-300/5"
-                  />
-                </div>
-
-                <div>
-                  <label className="mb-2 block text-sm font-bold text-slate-300">
-                    Role
-                  </label>
-                  <select
-                    required
-                    className="w-full rounded-2xl border border-white/10 bg-slate-950 px-4 py-3 text-white outline-none transition focus:border-cyan-300/50 focus:bg-cyan-300/5"
-                  >
-                    <option value="">Select role</option>
-                    <option>School Administrator</option>
-                    <option>Teacher</option>
-                    <option>Parent Representative</option>
-                    <option>IT Coordinator</option>
-                  </select>
-                </div>
-
-                <div>
-                  <label className="mb-2 block text-sm font-bold text-slate-300">
-                    Number of Students
-                  </label>
-                  <select
-                    required
-                    className="w-full rounded-2xl border border-white/10 bg-slate-950 px-4 py-3 text-white outline-none transition focus:border-cyan-300/50 focus:bg-cyan-300/5"
-                  >
-                    <option value="">Select range</option>
-                    <option>Below 500</option>
-                    <option>500 to 1,000</option>
-                    <option>1,001 to 2,000</option>
-                    <option>2,001 to 3,000</option>
-                    <option>Above 3,000</option>
-                  </select>
-                </div>
-
-                <div className="md:col-span-2">
-                  <label className="mb-2 block text-sm font-bold text-slate-300">
-                    Message
-                  </label>
-                  <textarea
-                    rows="4"
-                    placeholder="Tell us about your school’s attendance and safety needs..."
-                    className="w-full resize-none rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-3 text-white outline-none transition placeholder:text-slate-600 focus:border-cyan-300/50 focus:bg-cyan-300/5"
-                  />
-                </div>
-
-                <div className="mt-2 flex flex-col gap-3 md:col-span-2 sm:flex-row">
-                  <button
-                    type="submit"
-                    className="premium-button rounded-2xl bg-cyan-300 px-7 py-4 font-black text-slate-950 hover:bg-cyan-200"
-                  >
-                    Submit Demo Request
-                  </button>
-
-                  <button
-                    type="button"
-                    onClick={closeDemoForm}
-                    className="rounded-2xl border border-white/10 bg-white/[0.04] px-7 py-4 font-bold text-slate-300 hover:bg-white/10"
-                  >
-                    Cancel
-                  </button>
-                </div>
-              </form>
-            )}
-          </div>
-        </div>
-      )}
+    <button
+      type="button"
+      onClick={openDemoForm}
+      className="premium-button mt-10 inline-flex rounded-2xl bg-gradient-to-r from-cyan-300 to-blue-400 px-10 py-4 font-black text-slate-950 shadow-[0_0_40px_rgba(34,211,238,.25)] transition hover:-translate-y-1 hover:shadow-[0_0_60px_rgba(34,211,238,.35)]"
+    >
+      Request Demo Form
+    </button>
+  </div>
+</section>
 
       <footer className="border-t border-white/10 px-5 py-8 text-center text-sm text-slate-500">
         © 2026 Class Guard. Smart Attendance & Student Safety System.
